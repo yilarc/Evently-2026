@@ -157,6 +157,7 @@ p {
     --spacing-l: 0.75rem;   /*12px*/
     --spacing-xl: 1rem;     /*16px*/
     --spacing-xxl: 1.25rem; /*20px*/
+    --spacing-3xl: 1.5rem; /*24px*/
 }
 
 /* ==========================
@@ -168,7 +169,7 @@ body {
 }
 
 .page {
-    width: 80%;
+    width: 70%;
     margin-inline: auto;
     padding: 1.5rem;
     background-color: var(--white);
@@ -180,7 +181,7 @@ body {
         Header
    ========================== */
 .header {
-    width: 80%;
+    width: 70%;
     margin-inline: auto;
     padding: 1.5rem;
     background-color: var(--white);
@@ -188,7 +189,7 @@ body {
 
 .header-nav {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     align-items: center;
 }
 
@@ -196,33 +197,46 @@ body {
     display: flex;
     align-items: center;
     justify-content: start;
+    gap: 0.5rem;
     p {
-        font-weight: bold;
+        font-weight: 800;
+        font-size:1.5rem;
     }
+
+    grid-column: 1/2;
 }
 
 .header-links {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1rem;
+    gap: var(--spacing-xxl);
 
-a {
-    color: black;
-    font-weight: 500;
+    a {
+        color: black;
+        font-weight: 600;
+    }
+
+    a:hover {
+        color: var(--purple-600);
+        text-decoration: underline;
+    }
+
+    a[href="index.html"] {
+      color:var(--purple-600);
+    }
+
+    grid-column: 2/4;
 }
 
-a:hover {
-    color: var(--purple-600);
-    text-decoration: underline;
-}
-}
+
 
 .create-account {
     display: flex;
     align-items: center;
     justify-content: end;
     gap: 1rem;
+    color: var(--purple-600);
     button {
         padding: 0.25rem 1rem;
         border-radius: 0.25rem;
@@ -230,6 +244,7 @@ a:hover {
         color:var(--white);
         cursor: pointer;
     }
+    grid-column: 4/5;
 }
 
 
@@ -241,13 +256,13 @@ a:hover {
 .footer {
     width: 100%;
     margin-inline: auto;
-    padding: 1.5rem;
-    background-color:rgb(10, 10, 33);
+    padding: 4rem 2rem;
+    background-color:oklch(17.248% 0.03091 282.677);
 }
 
 .footer-nav {
     display: grid;
-    width: 80%;
+    width: 70%;
     margin: 0 auto;
     grid-template-columns: repeat(4, 1fr);
     align-items: flex-start;
