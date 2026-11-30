@@ -186,7 +186,7 @@ body {
     background-color: var(--white);
 }
 
-.navigation {
+.header-nav {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     align-items: center;
@@ -201,12 +201,11 @@ body {
     }
 }
 
-.links {
+.header-links {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 1rem;
-}
 
 a {
     color: black;
@@ -216,6 +215,7 @@ a {
 a:hover {
     color: var(--purple-600);
     text-decoration: underline;
+}
 }
 
 .create-account {
@@ -228,6 +228,7 @@ a:hover {
         border-radius: 0.25rem;
         background-color: var(--purple-600);
         color:var(--white);
+        cursor: pointer;
     }
 }
 
@@ -236,6 +237,63 @@ a:hover {
 /* ==========================
         Footer
    ========================== */    
+
+.footer {
+    width: 100%;
+    margin-inline: auto;
+    padding: 1.5rem;
+    background-color:rgb(10, 10, 33);
+}
+
+.footer-nav {
+    display: grid;
+    width: 80%;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: flex-start;
+    color: lightgrey;
+    
+}
+
+.footer-summary {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    p {
+        font-weight: bold;
+    }
+}
+
+.footer-icons {
+    display: flex;
+    gap: 2rem; 
+}
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items:last baseline;
+    gap: 1rem;
+
+    .footer-title {
+        font-weight: 800;
+    }
+    
+    a:hover {
+        color: var(--purple-600);
+        text-decoration: underline;
+    }
+}
+
 
 /* ==========================
         Hero
