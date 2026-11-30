@@ -1,43 +1,3 @@
-:root {
-    /* Fonts */
-    --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
-    --font-poppins: 'Poppins', system-ui, -apple-system, sans-serif;
-
-    /* Brand Colors */
-    --purple-100: oklch(95.6% 0.028 282);
-    --purple-200: oklch(91.7% 0.049 281);
-    --purple-400: oklch(65.382% 0.18828 279.856);
-    --purple-600: oklch(51.52% 0.2801 282.26);
-    --purple-800: oklch(33.8% 0.24 285);
-    --indigo-100: oklch(94.5% 0.015 264);
-
-    /* Neutral Colors */
-    --gray-50: oklch(98.53% 0.0076 250.77);
-    --gray-100: oklch(96.5% 0.01 250);
-    --gray-300: oklch(85.82% 0.0156 254.4);
-    --gray-400: oklch(70.12% 0.019 252.3);
-    --gray-600: oklch(44.51% 0.0304 257.65);
-    --gray-900: oklch(18.23% 0.0298 274.65);
-    --gray-950: oklch(18.23% 0.0298 274.65);
-    --white: oklch(100% 0 0);
-
-    /* Utility Colors */
-    --mint-50: oklch(97.5% 0.015 165);
-    --mint-200: oklch(92% 0.035 165);
-    --emerald-100: oklch(95.9% 0.04 144);
-    --emerald-800: oklch(52.71% 0.1654 142.1);
-    --orange-100: oklch(96.8% 0.05 90);
-    --orange-800: oklch(55% 0.14 75);
-    --pink-100: oklch(94.8% 0.035 348);
-    --pink-800: oklch(48.55% 0.2038 350.7);
-    --blue-100: oklch(92.8% 0.05 250);
-    --blue-800: oklch(45% 0.20 260);
-
-    /* Spacing */
-    --spacing: 0.25rem;
-}
-
-
 
 /* ==========================================
     Basic reset & typography
@@ -115,13 +75,199 @@ p {
 }
 
 
+/* ==========================
+    Skip link & accessibility 
+========================== */
+
+.skip-link {
+  position: absolute;
+  top: -7rem;
+  left: 1rem;
+  z-index: 1000;
+
+  padding: 0.75rem 1.5rem;
+  background: var(--color-box);
+  color: var(--color-black);
+  font-weight: 700;
+  border: 0.125rem solid var(--color-black);
+  border-radius: 0.25rem;
+}
+
+/* Skip link i fokusstate : blir synlig*/
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Screen-reader utility (Visually Hidden) */
+/* .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+} */
+
+/* ==========================
+        Variables
+   ========================== */
+
+:root {
+    /* Fonts */
+    --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-poppins: 'Poppins', system-ui, -apple-system, sans-serif;
+
+    /* Brand Colors */
+    --purple-100: oklch(95.6% 0.028 282);
+    --purple-200: oklch(91.7% 0.049 281);
+    --purple-400: oklch(65.382% 0.18828 279.856);
+    --purple-600: oklch(51.52% 0.2801 282.26);
+    --purple-800: oklch(33.8% 0.24 285);
+    --indigo-100: oklch(94.5% 0.015 264);
+
+    /* Neutral Colors */
+    --gray-50: oklch(98.53% 0.0076 250.77);
+    --gray-100: oklch(96.5% 0.01 250);
+    --gray-300: oklch(85.82% 0.0156 254.4);
+    --gray-400: oklch(70.12% 0.019 252.3);
+    --gray-600: oklch(44.51% 0.0304 257.65);
+    --gray-900: oklch(18.23% 0.0298 274.65);
+    --gray-950: oklch(18.23% 0.0298 274.65);
+    --white: oklch(100% 0 0);
+
+    /* Utility Colors */
+    --mint-50: oklch(97.5% 0.015 165);
+    --mint-200: oklch(92% 0.035 165);
+    --emerald-100: oklch(95.9% 0.04 144);
+    --emerald-800: oklch(52.71% 0.1654 142.1);
+    --orange-100: oklch(96.8% 0.05 90);
+    --orange-800: oklch(55% 0.14 75);
+    --pink-100: oklch(94.8% 0.035 348);
+    --pink-800: oklch(48.55% 0.2038 350.7);
+    --blue-100: oklch(92.8% 0.05 250);
+    --blue-800: oklch(45% 0.20 260);
+
+    /* Spacing */
+    --spacing-xs: 0.125rem; /*2px*/
+    --spacing-s: 0.25rem;   /*4px*/
+    --spacing-m: 0.5rem;    /*8px*/
+    --spacing-l: 0.75rem;   /*12px*/
+    --spacing-xl: 1rem;     /*16px*/
+    --spacing-xxl: 1.25rem; /*20px*/
+}
+
+/* ==========================
+    Background color and margin
+==========================*/
+
+body {
+    background-color: var(--white);
+}
+
+.page {
+    width: 80%;
+    margin-inline: auto;
+    padding: 1.5rem;
+    background-color: var(--white);
+    text-align: start;
+}
+
+
+/* ==========================
+        Header
+   ========================== */
+.header {
+    width: 80%;
+    margin-inline: auto;
+    padding: 1.5rem;
+    background-color: var(--white);
+}
+
+.navigation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    p {
+        font-weight: bold;
+    }
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+a {
+    color: black;
+    font-weight: 500;
+}
+
+a:hover {
+    color: var(--purple-600);
+    text-decoration: underline;
+}
+
+.create-account {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 1rem;
+    button {
+        padding: 0.25rem 1rem;
+        border-radius: 0.25rem;
+        background-color: var(--purple-600);
+        color:var(--white);
+    }
+}
+
+
+
+/* ==========================
+        Footer
+   ========================== */    
+
+/* ==========================
+        Hero
+   ========================== */  
+
+/* ==========================
+        Search
+   ========================== */  
+
+/* ==========================
+        Cards
+   ========================== */  
+
+/* ==========================
+        Information
+   ========================== */  
+
+
+
+
+
+
+
+
 /* Kevin Powell's content-grid layout pattern */
 /*
 See these for more info:
 https://www.youtube.com/watch?v=c13gpBrnGEw
 https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
-.content-grid {
+
+/* .content-grid {
     --padding-inline: calc(var(--spacing) * 6);
     --content-max-width: 75rem;
     --breakout-max-width: 85rem;
@@ -147,18 +293,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
     display: grid;
     grid-template-columns: inherit;
-}
+} */
 
 
-/* Screen-reader utility (Visually Hidden) */
-.visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
+
+
