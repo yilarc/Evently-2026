@@ -229,8 +229,6 @@ body {
     grid-column: 2/4;
 }
 
-
-
 .header-actions {
     display: flex;
     align-items: center;
@@ -249,7 +247,9 @@ body {
     grid-column: 4/5;
 }
 
-
+.header-hamburger {
+    display: none;
+}
 
 /* ==========================
         Footer
@@ -269,7 +269,7 @@ body {
     grid-template-columns: repeat(4, 1fr);
     align-items: flex-start;
     color: lightgrey;
-    
+    gap: 2rem;
 }
 
 .footer-summary {
@@ -441,47 +441,25 @@ body {
         }
 
         .hero-gallery .big-img {
-        grid-row: auto;
-        
+        grid-row: auto;        
+        }
+    }  
+    
+    .header-nav, .header-actions button {
+        display: none;
     }
-}
-}
 
-/* Kevin Powell's content-grid layout pattern */
-/*
-See these for more info:
-https://www.youtube.com/watch?v=c13gpBrnGEw
-https://www.youtube.com/watch?v=cf-J4ffMBfo
-*/
+    .header-hamburger {
+        display: flex;
+        justify-content: end;
+        grid-column: 4/5;
+    }
 
-/* .content-grid {
-    --padding-inline: calc(var(--spacing) * 6);
-    --content-max-width: 75rem;
-    --breakout-max-width: 85rem;
-
-    --breakout-size: calc((var(--breakout-max-width) - var(--content-max-width)) / 2);
-
-    display: grid;
-    grid-template-columns:
-        [full-width-start] minmax(var(--padding-inline), 1fr) [breakout-start] minmax(0, var(--breakout-size)) [content-start] minmax(min(100% - (var(--padding-inline) * 2), var(--content-max-width)), 1fr) [content-end] minmax(0, var(--breakout-size)) [breakout-end] minmax(var(--padding-inline), 1fr) [full-width-end];
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        
 }
 
-.content-grid> :not(.breakout, .full-width),
-.full-width> :not(.breakout, .full-width) {
-    grid-column: content;
+
 }
-
-.content-grid>.breakout {
-    grid-column: breakout;
-}
-
-.content-grid>.full-width {
-    grid-column: full-width;
-
-    display: grid;
-    grid-template-columns: inherit;
-} */
-
-
-
-
