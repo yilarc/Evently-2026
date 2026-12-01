@@ -187,7 +187,7 @@ body {
     background-color: var(--white);
 }
 
-.header-nav {
+.header-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     align-items: center;
@@ -206,7 +206,7 @@ body {
     grid-column: 1/2;
 }
 
-.header-links {
+.header-nav {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -231,17 +231,19 @@ body {
 
 
 
-.create-account {
+.header-actions {
     display: flex;
     align-items: center;
     justify-content: end;
     gap: 1rem;
     color: var(--purple-600);
+    
     button {
         padding: 0.25rem 1rem;
         border-radius: 0.25rem;
         background-color: var(--purple-600);
         color:var(--white);
+        border-color: var(--purple-600);
         cursor: pointer;
     }
     grid-column: 4/5;
@@ -260,7 +262,7 @@ body {
     background-color:oklch(17.248% 0.03091 282.677);
 }
 
-.footer-nav {
+.footer-container {
     display: grid;
     width: 70%;
     margin: 0 auto;
@@ -293,7 +295,7 @@ body {
 }
 }
 
-.footer-links {
+.footer-nav {
     display: flex;
     flex-direction: column;
     align-items:last baseline;
@@ -314,6 +316,74 @@ body {
         Hero
    ========================== */  
 
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.hero-eyebrow {
+    padding: 0.25rem 1rem;
+    background-color: var(--purple-200);
+    color:var(--purple-600);
+    font-weight: 600;
+    font-size: small;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    padding-block: 1.5rem;
+}
+
+.hero-description {
+    padding-block-end: 1.25rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    margin-block-end: 2rem;
+}
+
+.hero-button-primary button{
+    padding: 0.25rem 1.5rem;
+    color: var(--white);
+    background-color: var(--purple-600);
+    border-color: var(--purple-600);
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+
+.hero-button-secondary button{
+    padding: 0.25rem 1.5rem;
+    color: var(--purple-600);
+    background-color: var(--white);
+    border-color: var(--purple-600);
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+
+.hero-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(2,220px);
+    gap: 0.5rem;
+    justify-content: end;
+
+
+    img{
+      width:100%;
+      height:100%;
+      object-fit:cover; 
+      display:block;
+      border-radius: 0.25rem;
+    }
+ 
+    .big-img {
+      grid-row: span 2;   /* big image occupies both rows */
+    }
+}
 /* ==========================
         Search
    ========================== */  
@@ -328,10 +398,43 @@ body {
 
 
 
+/* ==========================
+        Responsive design
+   ========================== */ 
 
+@media (max-width: 1300px) {
+    .page, .header, .footer {
+    width: 100%;
+}
+}
 
+@media (max-width: 870px) {
+    .hero-section {
+        
+        h1 {
+            font-size: 2.5rem;
+        }
 
+        display: flex;
+        flex-direction: column;
 
+        .hero-gallery {
+            display: flex;
+
+        }
+        .big-img { 
+
+            height:auto;
+            object-fit:cover; 
+            display:block;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+}
 
 /* Kevin Powell's content-grid layout pattern */
 /*
