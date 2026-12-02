@@ -309,7 +309,7 @@ body {
     gap: 1rem;
 
     .footer-title {
-        font-weight: 800;
+        font-weight: 600;
     }
     
     a:hover {
@@ -544,11 +544,10 @@ body {
         padding-inline: 3rem;
     }
     
-    /* .footer-container {
+    .footer-nav {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    justify-content: center;
-    } */
+    }
 
 }
 }
