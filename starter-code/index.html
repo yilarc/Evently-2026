@@ -90,19 +90,41 @@
             </article>
         </section>
 
+        <section class="event-wrapper">
+            <article class="event-search">    
+                <p>Hitta rätt evenemang</p>
+                
+                
+                <form action="#" method="get">
+                    <div class="event-field">
+                        <label for="search">Sökord</label>
+                        <input type="text" id="name" name="name" placeholder="Sök på t.ex. konsert" required minlength="3">
+                    </div>
 
-        Hitta rätt evenemang
+                    <div class="event-field">
+                        <label for="category">Kategori</label>
+                        <select id="category" name="category">
+                            <option value="">Alla kategorier</option>
+                            <option value="">Konsert</option>
+                            <option value="">Marknad</option>
+                            <option value="">Workshop</option>
+                            <option value="">Familj</option>
+                            <option value="">Sport / Hälsa</option>
+                        </select>
+                    </div>
 
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
+                    <div class="event-field">
+                        <label for="date">Datum</label>
+                        <input type="date">
+                    </div>
+
+                    <button class="event-search-button">Sök evenemang</button>
+                </form>
+                <!-- </div> -->
+            </article>
+        </section>
+
+
 
         Populära evenemang
         Se alla evenemang
