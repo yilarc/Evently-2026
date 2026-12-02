@@ -342,6 +342,8 @@ body {
     color:var(--purple-600);
     font-weight: 600;
     font-size: small;
+    text-transform: uppercase;
+    border-radius: 0.25rem;
 }
 
 .hero-title {
@@ -481,9 +483,64 @@ body {
     }
 }
 
+.popular-events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
 
+.event-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--gray-300);
+    border-radius: 0.75rem;
+}
 
+.event-card-image {
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+}
 
+.event-card-content {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.5rem;
+
+    h3 {
+        font-size: 1rem;
+        font-weight: 800;
+    }
+
+    p {
+        font-size: small;
+        color: var(--gray-600);
+    }
+}
+
+.event-card-tags {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-end: 0.5rem;
+    
+    .event-card-category {
+        background-color: var(--emerald-100);
+        color: var(--emerald-800);
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: small;
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.25rem;
+        align-self: flex-start;
+    }
+
+    .event-card-date {
+        font-size: small;
+        color: var(--gray-600);
+    }
+
+}
 
 /* ==========================
         Information
