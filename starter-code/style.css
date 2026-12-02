@@ -409,6 +409,7 @@ body {
     width: 100%;
     background-color: var(--purple-100);
     padding-block: 0.5rem;
+    margin-block: 1rem;
 }    
 
 .event-search {
@@ -450,8 +451,39 @@ body {
 }
 
 /* ==========================
-        Cards
+        Popular event cards
    ========================== */  
+
+.popular-events {
+    display: grid;
+    width: 70%;
+    margin-inline: auto;
+    padding: 1.5rem;
+}
+
+.popular-events-header {
+    display: flex;
+    justify-content: space-between;
+    margin-block-end: 1rem;
+
+    h2 {
+        font-size: 1.25rem;
+        font-weight: 800;
+    }
+
+    a {
+        color: var(--purple-600);
+        font-weight: 600;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+}
+
+
+
+
 
 /* ==========================
         Information
