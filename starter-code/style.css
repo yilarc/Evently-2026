@@ -197,9 +197,9 @@ body {
     align-items: center;
     justify-content: start;
     gap: 0.5rem;
-    p {
-        font-weight: 800;
-        font-size:1.5rem;
+    h1 {
+        font-weight: 700;
+        font-size: 1.5rem;
     }
 
     grid-column: 1/2;
@@ -287,8 +287,9 @@ body {
         display: flex;
         align-items: center;
         justify-content: start;
-        p {
-            font-weight: bold;
+        h1 {
+            font-weight: 700;
+            font-size: 1.5rem;
         }
     }
 
@@ -314,7 +315,7 @@ body {
     gap: 1rem;
 
     .footer-title {
-        font-weight: 600;
+        font-weight: 700;
     }
     
     a:hover {
@@ -420,10 +421,10 @@ body {
     margin-inline: auto;
     padding: 1.5rem;
     
-    p {
+    h2 {
         font-size: large;
         font-weight: 800;
-        margin-block-end: 2rem;
+        margin-block-end: 1rem;
     }
 
     form {
@@ -488,6 +489,7 @@ body {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
+    /* cursor: pointer; */
 }
 
 .event-card {
