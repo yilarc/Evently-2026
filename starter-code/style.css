@@ -429,7 +429,8 @@ body {
     form {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 2rem;
+        gap: 1rem;
+        min-width: 0;
     }
     
     .event-field {
@@ -579,7 +580,7 @@ body {
    ========================== */ 
 
 @media (max-width: 1300px) {
-    .header, .hero-section, .event-search, .footer-container {
+    .header, .hero-section, .event-search, .popular-events, .footer-container {
     width: 100%;
 }
 }
@@ -618,7 +619,7 @@ body {
         }
     }
     
-    .event-search form {
+    .event-search form, .popular-events-grid  {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }  
@@ -627,7 +628,7 @@ body {
 
 /*---mobile ---*/
 @media (max-width: 600px) {
-    .hero-section, .event-search form, .footer-container {
+    .hero-section, .event-search form, .popular-events-grid, .footer-container {
         display: flex;
         flex-direction: column;
         
@@ -663,6 +664,11 @@ body {
     
     .event-search {
         padding-inline: 3rem;
+    
+        button {
+            width: 100%;
+        }
+    
     }
     
     .footer-nav {
