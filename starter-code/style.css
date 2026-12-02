@@ -406,7 +406,7 @@ body {
         Event search
    ========================== */  
 
-.event-wrapper {
+.search-event-wrapper {
     
     display:flex;
     width: 100%;
@@ -573,8 +573,64 @@ body {
 }
 
 /* ==========================
-        Information
+        Benefits banner
    ========================== */  
+
+.benefits-wrapper {
+    display: flex;
+    background-color: var(--mint-50);
+}
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 70%;
+    margin-inline: auto;
+    padding: 1.5rem;
+    gap: 5rem;
+}
+
+.benefits-content {
+    display: flex;
+    gap: 2rem;
+    
+
+    .benefits-icon {
+        display: flex;
+        align-items: center;
+
+        width: 3.5rem;
+        height: 3.5rem; 
+        aspect-ratio: 1/1;
+        justify-content: center;
+        border-radius: 50%;
+        background-color: var(--mint-200);
+
+
+        svg {
+        width: 1.75rem;
+        height: 1.75rem;
+        
+        }
+    }
+
+    .benefits-description {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        h3 {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        p{
+            font-size: small;
+            color: var(--gray-600);
+        }
+    }
+}
+
 
 
 /* ==========================
