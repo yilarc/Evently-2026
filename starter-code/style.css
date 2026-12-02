@@ -497,7 +497,10 @@ body {
         grid-row: auto;        
         }
     }  
- 
+    
+    .event-search {
+        padding-inline: 3rem;
+    }
         
 }
 
