@@ -579,6 +579,7 @@ body {
 .benefits-wrapper {
     display: flex;
     background-color: var(--mint-50);
+    padding-block: 2rem;
 }
 
 .benefits-container {
@@ -587,14 +588,13 @@ body {
     width: 70%;
     margin-inline: auto;
     padding: 1.5rem;
-    gap: 5rem;
+    gap: 4rem;
 }
 
 .benefits-content {
     display: flex;
     gap: 2rem;
     
-
     .benefits-icon {
         display: flex;
         align-items: center;
@@ -606,11 +606,9 @@ body {
         border-radius: 50%;
         background-color: var(--mint-200);
 
-
         svg {
         width: 1.75rem;
         height: 1.75rem;
-        
         }
     }
 
@@ -632,13 +630,12 @@ body {
 }
 
 
-
 /* ==========================
         Responsive design
    ========================== */ 
 
 @media (max-width: 1300px) {
-    .header, .hero-section, .event-search, .popular-events, .footer-container {
+    .header, .hero-section, .event-search, .popular-events, .benefits-container, .footer-container {
     width: 100%;
 }
 }
@@ -681,8 +678,17 @@ body {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }  
+    .benefits-container {
+        gap: 3rem;
+    }
+    .benefits-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
     
-
+}
 
 /*---mobile ---*/
 @media (max-width: 600px) {
@@ -728,11 +734,23 @@ body {
         }
     
     }
+
+    .benefits-container {
+        display: flex;
+        flex-direction: column;
+        margin-inline:2rem;
+
+        .benefits-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }        
+    }
     
     .footer-nav {
     display: grid;
     grid-template-columns: 1fr 1fr;
     }
 
-}
 }
