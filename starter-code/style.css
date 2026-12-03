@@ -326,7 +326,7 @@ body {
 
 
 /* ==========================
-        Hero
+        Hero section
    ========================== */  
 
 .hero-section {
@@ -335,6 +335,7 @@ body {
     width: 70%;
     margin-inline: auto;
     padding: 1.5rem;
+    gap: 2rem;
 }
 
 .hero-eyebrow {
@@ -360,25 +361,25 @@ body {
 .hero-actions {
     display: flex;
     gap: 1rem;
-    margin-block-end: 2rem;
-}
 
-.hero-button-primary button{
-    padding: 0.25rem 1.5rem;
-    color: var(--white);
-    background-color: var(--purple-600);
-    border-color: var(--purple-600);
-    border-radius: 0.25rem;
-    cursor: pointer;
-}
 
-.hero-button-secondary button{
-    padding: 0.25rem 1.5rem;
-    color: var(--purple-600);
-    background-color: var(--white);
-    border-color: var(--purple-600);
-    border-radius: 0.25rem;
-    cursor: pointer;
+    .hero-button-primary button{
+        padding: 0.25rem 1.5rem;
+        color: var(--white);
+        background-color: var(--purple-600);
+        border-color: var(--purple-600);
+        border-radius: 0.25rem;
+        cursor: pointer;
+    }
+    
+    .hero-button-secondary button{
+        padding: 0.25rem 1.5rem;
+        color: var(--purple-600);
+        background-color: var(--white);
+        border-color: var(--purple-600);
+        border-radius: 0.25rem;
+        cursor: pointer;
+    }
 }
 
 .hero-gallery {
@@ -403,11 +404,10 @@ body {
 }
 
 /* ==========================
-        Event search
+        Event search wrapper
    ========================== */  
 
-.search-event-wrapper {
-    
+.event-search-wrapper{
     display:flex;
     width: 100%;
     background-color: var(--purple-100);
@@ -455,7 +455,7 @@ body {
 }
 
 /* ==========================
-        Popular event cards
+        Popular events section
    ========================== */  
 
 .popular-events {
@@ -573,7 +573,7 @@ body {
 }
 
 /* ==========================
-        Benefits banner
+        Benefits wrapper
    ========================== */  
 
 .benefits-wrapper {
@@ -718,7 +718,6 @@ body {
             aspect-ratio: 1/1;
             min-width: 0;
             height:auto;
-            /* object-fit:cover;  */
         }
 
         .hero-gallery .big-img {
