@@ -288,10 +288,23 @@ body {
             font-size: 1.5rem;
         }
     }
+}
 
-    .footer-icons {
+.footer-icons {
+    display: flex;
+    gap: var(--spacing-l); 
+    
+    .footer-icon {
         display: flex;
-        gap: var(--spacing-l); 
+        align-items: center;
+
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        border-width: 1px;
+        border-color: var(--gray-400);
+        border-style: solid;
+        justify-content: center;
     }
 }
 
